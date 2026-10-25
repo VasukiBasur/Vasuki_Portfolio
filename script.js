@@ -234,7 +234,24 @@ document.addEventListener("DOMContentLoaded", () => {
                     <path d="M12 2a10 10 0 0 1 10 10"></path>
                 </svg>
             `;
-            // Normal Formspree form submission continues
         });
     }
+
+    // ---------------------------------------------------------------
+    // 7. Interactive Certificate Click/Touch Handlers
+    // ---------------------------------------------------------------
+    const certCards = document.querySelectorAll(".certification-card, .exp-cert-btn, .timeline-cert-btn");
+    certCards.forEach(card => {
+        if (card.classList.contains("pending-cert")) {
+            card.addEventListener("click", (e) => {
+                e.preventDefault();
+                const title = card.querySelector("h3") ? card.querySelector("h3").textContent : "Certification";
+                showToast(`Certificate for ${title} will be available soon! 📄`);
+            });
+        } else if (card.hasAttribute("href")) {
+            card.addEventListener("click", () => {
+                showToast("Opening certificate document... 📄");
+            });
+        }
+    });
 });
