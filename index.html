@@ -1,756 +1,1207 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Vasuki Basur | Computer Science Engineering Student</title>
+    <title>Vasuki Basur | Computer Science Engineer & Developer Portfolio</title>
     <meta name="description"
-    content="Vasuki Basur is a Computer Science Engineering student passionate about software development, web development, problem-solving, and building digital solutions.">
-    <link rel="stylesheet" href="style.css"
+        content="Vasuki Basur is a Computer Science Engineering student passionate about software development, web engineering, artificial intelligence, and building scalable digital solutions.">
+    <link rel="icon"
+        href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220%22%20width=%22100%22%20height=%22100%22><text y=%22.9em%22 font-size=%2290%22>⚡</text></svg>">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
+
+    <!-- Ambient Glowing Backdrop & Cyber Mesh -->
+    <div class="ambient-mesh"></div>
+    <div class="ambient-orb ambient-orb-1"></div>
+    <div class="ambient-orb ambient-orb-2"></div>
+    <div class="ambient-orb ambient-orb-3"></div>
+
+    <!-- Scroll Progress Indicator -->
+    <div class="scroll-progress-bar" id="scrollProgress"></div>
+
     <!-- Navigation Bar -->
-<nav class="navbar">
-    <div class="logo">Vasuki</div>
+    <nav class="navbar" id="navbar">
+        <a href="#home" class="logo-container">
+            <div class="logo-badge">V</div>
+            <div class="logo-text">Vasuki<span class="logo-dot">.</span>dev</div>
+        </a>
 
-    <button class="menu-toggle" aria-label="Toggle navigation">
-        ☰
-    </button>
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+                stroke-linecap="round" stroke-linejoin="round">
+                <line x1="3" y1="12" x2="21" y2="12"></line>
+                <line x1="3" y1="6" x2="21" y2="6"></line>
+                <line x1="3" y1="18" x2="21" y2="18"></line>
+            </svg>
+        </button>
 
-    <ul class="nav-links">
-        <li><a href="#home">Home</a></li>
-        <li><a href="#about">About</a></li>
-        <li><a href="#education">Education</a></li>
-        <li><a href="#skills">Skills</a></li>
-        <li><a href="#projects">Projects</a></li>
-        <li><a href="#hackathons">Hackathons</a></li>
-        <li><a href="#certifications">Certifications</a></li>
-        <li><a href="#learning">Learning</a></li>
-        <li><a href="#resume">Resume</a></li>
-        <li><a href="#contact">Contact</a></li>
-    </ul>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#hackathons">Hackathons</a></li>
+            <li><a href="#certifications">Certifications</a></li>
+            <li><a href="#learning">Learning</a></li>
+            <li><a href="#resume">Resume</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
 
-    <button class="theme-toggle" aria-label="Toggle theme">
-    <span class="theme-icon">☀</span>
-</button>
-</nav>
-
-
-<!-- Hero Section -->
-<section id="home" class="hero">
-
-    <div class="hero-content">
-        <p class="greeting">Hello, I'm</p>
-
-        <h1>Vasuki Basur</h1>
-
-        <h2>Computer Science Engineering Student</h2>
-
-        <p>
-            I’m passionate about technology, problem-solving,
-            and building creative digital solutions.
-        </p>
-
-        <a href="#about" class="hero-button">Explore My Portfolio</a>
-    </div>
-
-</section>
-
-<!-- About Section -->
-<section id="about" class="about-section">
-
-    <div class="section-heading">
-        <p>GET TO KNOW ME</p>
-        <h2>About Me</h2>
-    </div>
-
-    <div class="about-container">
-
-        <div class="about-image">
-    <div class="image-placeholder">
-        <img src="images/profile.jpg" alt="Vasuki Basur">
-    </div>
-</div>
-
-        <div class="about-content">
-
-            <h3>Building ideas into digital experiences.</h3>
-
-            <p>
-                I'm Vasuki Basur, a Computer Science Engineering student
-                who enjoys learning new technologies and turning ideas
-                into practical solutions.
-            </p>
-
-            <p>
-                I have a strong interest in software development,
-                problem-solving, web development, and artificial
-                intelligence. I'm continuously improving my technical
-                skills through projects, coding practice, and hands-on
-                experiences.
-            </p>
-
-            <div class="about-highlights">
-
-                <div class="highlight">
-                    <strong>🎓</strong>
-                    <span>Computer Science<br>Engineering</span>
-                </div>
-
-                <div class="highlight">
-                    <strong>💻</strong>
-                    <span>Web Development<br>& Programming</span>
-                </div>
-
-                <div class="highlight">
-                    <strong>🚀</strong>
-                    <span>Always Learning<br>New Technologies</span>
-                </div>
-
-            </div>
-
+        <div class="nav-actions">
+            <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme" title="Switch Theme">
+                <svg class="theme-icon-svg" id="themeIcon" viewBox="0 0 24 24">
+                    <circle cx="12" cy="12" r="5"></circle>
+                    <line x1="12" y1="1" x2="12" y2="3"></line>
+                    <line x1="12" y1="21" x2="12" y2="23"></line>
+                    <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                    <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                    <line x1="1" y1="12" x2="3" y2="12"></line>
+                    <line x1="21" y1="12" x2="23" y2="12"></line>
+                    <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                    <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                </svg>
+            </button>
         </div>
+    </nav>
 
-    </div>
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-grid">
+            <div class="hero-content">
+                <div class="status-badge">
+                    <span class="pulse-dot"></span>
+                    <span>Available for Projects & Tech Opportunities</span>
+                </div>
 
-</section>
+                <p class="hero-greeting">&lt;Hello World, I'm /&gt;</p>
+                <h1>Vasuki Basur</h1>
 
-<!-- Education Section -->
-<section id="education" class="education-section">
+                <div class="hero-roles">
+                    <span>I build &amp; explore as a </span>
+                    <span class="typed-role" id="typedRole">Computer Science Engineer</span>
+                    <span class="typed-cursor">|</span>
+                </div>
 
-    <div class="section-heading">
-        <p>MY ACADEMIC JOURNEY</p>
-        <h2>Education</h2>
-    </div>
-
-    <div class="education-container">
-
-        <div class="education-card">
-
-            <div class="education-icon">🎓</div>
-
-            <div class="education-content">
-
-                <span class="education-year">
-                    2024 — 2028
-                </span>
-
-                <h3>Bachelor of Engineering</h3>
-
-                <h4>Computer Science Engineering</h4>
-
-                <p>
-                    PES Institute of Technology and Management
+                <p class="hero-bio">
+                    Computer Science Engineering student at PESITM with a passion for building intuitive digital
+                    experiences,
+                    scalable software, intelligent systems, and clean modern code.
                 </p>
 
+                <div class="hero-actions">
+                    <a href="#projects" class="btn-primary">
+                        <span>Explore Projects</span>
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                            <line x1="7" y1="17" x2="17" y2="7"></line>
+                            <polyline points="7 7 17 7 17 17"></polyline>
+                        </svg>
+                    </a>
+                    <a href="VasukiBasurResume.pdf" target="_blank" class="btn-secondary">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                            <polyline points="14 2 14 8 20 8"></polyline>
+                            <line x1="16" y1="13" x2="8" y2="13"></line>
+                            <line x1="16" y1="17" x2="8" y2="17"></line>
+                            <polyline points="10 9 9 9 8 9"></polyline>
+                        </svg>
+                        <span>View Resume</span>
+                    </a>
+                </div>
+
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <span class="stat-num">8.8</span>
+                        <span class="stat-label">CGPA (PESITM)</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-num">4+</span>
+                        <span class="stat-label">Projects Built</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-num">4+</span>
+                        <span class="stat-label">Hackathons</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-num">5+</span>
+                        <span class="stat-label">Certifications</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Hero Visual Showcase with Cyber Frame -->
+            <div class="hero-visual">
+                <div class="avatar-cyber-frame">
+                    <div class="avatar-halo"></div>
+                    <div class="avatar-rotating-ring"></div>
+
+                    <div class="avatar-inner-box">
+                        <img src="images/profile.jpg" alt="Vasuki Basur" loading="eager">
+                    </div>
+
+                    <div class="floating-pill pill-1">
+                        <div class="pill-icon">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2.5">
+                                <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" />
+                            </svg>
+                        </div>
+                        <span>CSE '28 • PESITM</span>
+                    </div>
+
+                    <div class="floating-pill pill-2">
+                        <div class="pill-icon">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2.5">
+                                <polyline points="16 18 22 12 16 6"></polyline>
+                                <polyline points="8 6 2 12 8 18"></polyline>
+                            </svg>
+                        </div>
+                        <span>Python • Full-Stack</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+        <div class="section-heading">
+            <span class="section-tag">About Me</span>
+            <h2>Turning Logic Into Interactive Realities</h2>
+            <p class="subtitle">A passionate developer on a mission to build impactful software and explore modern AI
+                systems.</p>
+        </div>
+
+        <div class="about-container">
+            <div class="about-card-banner">
+                <div class="about-quote">
+                    "I believe in the craft of clean code, intuitive UI, and <span>solving real-world problems</span>
+                    with purpose."
+                </div>
+                <p style="color: var(--text-secondary); font-size: 15px;">
+                    Currently pursuing Bachelor of Engineering in Computer Science at PES Institute of Technology &amp;
+                    Management.
+                </p>
+                <div class="about-badge-list">
+                    <div class="about-chip">
+                        <svg viewBox="0 0 24 24" fill="none" stroke-width="2.5" stroke-linecap="round">
+                            <polyline points="20 6 9 17 4 12"></polyline>
+                        </svg>
+                        <span>Algorithms &amp; DSA</span>
+                    </div>
+                    <div class="about-chip">
+                        <svg viewBox="0 0 24 24" fill="none" stroke-width="2.5" stroke-linecap="round">
+                            <polyline points="20 6 9 17 4 12"></polyline>
+                        </svg>
+                        <span>Interactive Web Apps</span>
+                    </div>
+                    <div class="about-chip">
+                        <svg viewBox="0 0 24 24" fill="none" stroke-width="2.5" stroke-linecap="round">
+                            <polyline points="20 6 9 17 4 12"></polyline>
+                        </svg>
+                        <span>AI &amp; Machine Learning</span>
+                    </div>
+                    <div class="about-chip">
+                        <svg viewBox="0 0 24 24" fill="none" stroke-width="2.5" stroke-linecap="round">
+                            <polyline points="20 6 9 17 4 12"></polyline>
+                        </svg>
+                        <span>Database Design</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="about-content">
+                <h3>Building ideas into digital experiences.</h3>
+                <p>
+                    I'm Vasuki Basur, a Computer Science Engineering student who thrives on learning modern web
+                    technologies,
+                    deepening algorithmic problem-solving abilities, and turning theoretical concepts into live
+                    applications.
+                </p>
+                <p>
+                    My interests span full-stack web development, backend architectures with Flask &amp; databases,
+                    and practical applications of machine learning &amp; NLP. When I'm not coding, you'll find me
+                    participating in hackathons
+                    and brainstorming creative tech solutions.
+                </p>
+
+                <div class="about-highlights">
+                    <div class="highlight-box">
+                        <div class="highlight-icon-wrap">
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                                <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+                            </svg>
+                        </div>
+                        <strong>B.E. Computer Science</strong>
+                        <span>PESITM • 2024–2028</span>
+                    </div>
+
+                    <div class="highlight-box">
+                        <div class="highlight-icon-wrap">
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <polyline points="16 18 22 12 16 6"></polyline>
+                                <polyline points="8 6 2 12 8 18"></polyline>
+                            </svg>
+                        </div>
+                        <strong>Modern Web Dev</strong>
+                        <span>Front to Back Architecture</span>
+                    </div>
+
+                    <div class="highlight-box">
+                        <div class="highlight-icon-wrap">
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
+                            </svg>
+                        </div>
+                        <strong>Fast Learner</strong>
+                        <span>Continuous Innovation</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="education-section">
+        <div class="section-heading">
+            <span class="section-tag">Academic Journey</span>
+            <h2>Educational Milestones</h2>
+            <p class="subtitle">A solid foundation in computer engineering, mathematical rigor, and scientific
+                fundamentals.</p>
+        </div>
+
+        <div class="education-container">
+            <!-- Degree -->
+            <div class="education-card">
+                <div>
+                    <div class="edu-header">
+                        <div class="edu-icon-badge">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                                <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+                            </svg>
+                        </div>
+                        <span class="education-year">2024 — 2028</span>
+                    </div>
+                    <div class="education-content">
+                        <h3>Bachelor of Engineering</h3>
+                        <h4>Computer Science Engineering</h4>
+                        <p>PES Institute of Technology and Management (PESITM), Shivamogga</p>
+                    </div>
+                </div>
                 <div class="education-score">
-                    <span>CGPA</span>
-                    <strong>8.8</strong>
+                    <span>Performance</span>
+                    <strong>8.8 CGPA</strong>
                 </div>
-
             </div>
 
-        </div>
-
-
-        <div class="education-card">
-
-            <div class="education-icon">📚</div>
-
-            <div class="education-content">
-
-                <span class="education-year">
-                    Higher Secondary
-                </span>
-
-                <h3>Pre-University Course</h3>
-
-                <p>
-                    Science Stream
-                </p>
-
+            <!-- PU -->
+            <div class="education-card">
+                <div>
+                    <div class="edu-header">
+                        <div class="edu-icon-badge">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
+                                <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
+                            </svg>
+                        </div>
+                        <span class="education-year">Higher Secondary</span>
+                    </div>
+                    <div class="education-content">
+                        <h3>Pre-University Course</h3>
+                        <h4>Science Stream (PCMB)</h4>
+                        <p>Shri Vidhyanikethan PU College, Karnataka</p>
+                    </div>
+                </div>
                 <div class="education-score">
                     <span>Percentage</span>
                     <strong>92%</strong>
                 </div>
-
             </div>
 
-        </div>
-
-
-        <div class="education-card">
-
-            <div class="education-icon">🏫</div>
-
-            <div class="education-content">
-
-                <span class="education-year">
-                    Secondary Education
-                </span>
-
-                <h3>SSLC</h3>
-
-                <p>
-                    Secondary School Education
-                </p>
-
+            <!-- SSLC -->
+            <div class="education-card">
+                <div>
+                    <div class="edu-header">
+                        <div class="edu-icon-badge">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+                                <polyline points="9 22 9 12 15 12 15 22"></polyline>
+                            </svg>
+                        </div>
+                        <span class="education-year">Secondary Education</span>
+                    </div>
+                    <div class="education-content">
+                        <h3>SSLC</h3>
+                        <h4>Secondary School Education</h4>
+                        <p>Karnataka Secondary Education Examination Board (KSEEB)</p>
+                    </div>
+                </div>
                 <div class="education-score">
                     <span>Percentage</span>
                     <strong>98%</strong>
                 </div>
+            </div>
+        </div>
+    </section>
 
+    <!-- Skills Section -->
+    <section id="skills" class="skills-section">
+        <div class="section-heading">
+            <span class="section-tag">Technical Competencies</span>
+            <h2>Skills &amp; Technologies</h2>
+            <p class="subtitle">Core languages, tools, and technical competencies developed through projects and
+                practical problem solving.</p>
+        </div>
+
+        <div class="skills-grid">
+            <!-- Python -->
+            <div class="skill-card">
+                <div class="skill-card-top">
+                    <div class="skill-icon-wrap">
+                        <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor">
+                            <path
+                                d="M11.91 2c-3.18 0-4.99.27-5.75 1.05-.72.74-.75 2.1-.75 3.95v1.89h6.64v.95H3.6c-1.85 0-3.21.03-3.95.75C-.74 11.23-.74 13-.74 16.19c0 3.19.04 4.98.79 5.74.74.74 2.1.75 3.95.75h1.89v-6.64h.95v8.45c0 1.85.03 3.21.75 3.95.76.75 2.57.81 5.75.81s4.99-.06 5.75-.81c.72-.74.75-2.1.75-3.95v-1.89h-6.64v-.95h8.45c1.85 0 3.21-.03 3.95-.75.75-.76.75-2.55.75-5.74 0-3.19-.04-4.98-.79-5.74-.74-.74-2.1-.75-3.95-.75h-1.89v6.64h-.95V2.81c0-1.85-.03-3.21-.75-3.95C16.9 2.27 15.09 2 11.91 2zM9.54 4.14a1.07 1.07 0 1 1 0 2.14 1.07 1.07 0 0 1 0-2.14zm4.92 15.72a1.07 1.07 0 1 1 0 2.14 1.07 1.07 0 0 1 0-2.14z" />
+                        </svg>
+                    </div>
+                    <span class="skill-tag">Language</span>
+                </div>
+                <h3>Python</h3>
+                <p>Software development, data manipulation, algorithm implementations, and AI/NLP prototyping.</p>
+                <div class="skill-meter">
+                    <div class="skill-fill" style="width: 88%;"></div>
+                </div>
             </div>
 
-        </div>
-
-    </div>
-
-</section>
-
-
-<!-- Skills Section -->
-<section id="skills" class="skills-section">
-
-    <div class="section-heading">
-        <p>MY EXPERTISE</p>
-        <h2>Skills & Technologies</h2>
-    </div>
-
-    <div class="skills-grid">
-
-        <div class="skill-card">
-            <div class="skill-icon">🐍</div>
-            <h3>Python</h3>
-            <p>Programming & Problem Solving</p>
-        </div>
-
-        <div class="skill-card">
-            <div class="skill-icon">💻</div>
-            <h3>C Programming</h3>
-            <p>Programming Fundamentals</p>
-        </div>
-
-        <div class="skill-card">
-            <div class="skill-icon">🌐</div>
-            <h3>HTML & CSS</h3>
-            <p>Web Development & UI Design</p>
-        </div>
-
-        <div class="skill-card">
-            <div class="skill-icon">⚡</div>
-            <h3>JavaScript</h3>
-            <p>Interactive Web Experiences</p>
-        </div>
-
-        <div class="skill-card">
-            <div class="skill-icon">🗄️</div>
-            <h3>SQL & DBMS</h3>
-            <p>Database Management</p>
-        </div>
-
-        <div class="skill-card">
-            <div class="skill-icon">🧠</div>
-            <h3>AI & Machine Learning</h3>
-            <p>Exploring Intelligent Systems</p>
-        </div>
-
-    </div>
-
-</section>
-
-<!-- Projects Section -->
-<section id="projects" class="projects-section">
-
-    <div class="section-heading">
-        <p>WHAT I'VE BUILT</p>
-        <h2>Featured Projects</h2>
-    </div>
-
-    <div class="projects-grid">
-
-        <!-- Project 1 -->
-        <div class="project-card">
-
-            <div class="project-number">01</div>
-
-            <div class="project-icon">🤖</div>
-
-            <h3>InsightAI</h3>
-
-            <p>
-                An AI-powered sentiment analysis web application
-                that analyzes text and presents sentiment insights
-                through an interactive dashboard.
-            </p>
-
-            <div class="project-tags">
-                <span>Python</span>
-                <span>Flask</span>
-                <span>TextBlob</span>
-                <span>Chart.js</span>
+            <!-- C Programming -->
+            <div class="skill-card">
+                <div class="skill-card-top">
+                    <div class="skill-icon-wrap">
+                        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                            <path d="M16 8a5 5 0 1 0 0 8"></path>
+                        </svg>
+                    </div>
+                    <span class="skill-tag">Core / Systems</span>
+                </div>
+                <h3>C Programming</h3>
+                <p>Pointers, memory management, data structures, and foundational computer architecture.</p>
+                <div class="skill-meter">
+                    <div class="skill-fill" style="width: 85%;"></div>
+                </div>
             </div>
-        
-        
-<a href="https://github.com/VasukiBasur/InsightAI"
-   class="project-button"
-   target="_blank"
-   rel="noopener noreferrer">
-    View Project →
-</a>
-        
 
-        </div>
-
-
-        <!-- Project 2 -->
-        <div class="project-card">
-
-            <div class="project-number">02</div>
-
-            <div class="project-icon">🧵</div>
-
-            <h3>Heritage Handloom Management</h3>
-
-            <p>
-                A database-driven platform designed to digitize
-                handloom business operations and connect artisans,
-                suppliers, customers, and delivery partners.
-            </p>
-
-            <div class="project-tags">
-                <span>HTML</span>
-                <span>CSS</span>
-                <span>JavaScript</span>
-                <span>SQL</span>
+            <!-- HTML & CSS -->
+            <div class="skill-card">
+                <div class="skill-card-top">
+                    <div class="skill-icon-wrap">
+                        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <polygon points="12 2 2 7 12 12 22 7 12 2"></polygon>
+                            <polyline points="2 17 12 22 22 17"></polyline>
+                            <polyline points="2 12 12 17 22 12"></polyline>
+                        </svg>
+                    </div>
+                    <span class="skill-tag">Frontend</span>
+                </div>
+                <h3>HTML5 &amp; Modern CSS</h3>
+                <p>Semantic structuring, responsive design, Flexbox/Grid, CSS custom tokens, and glassmorphism UI.</p>
+                <div class="skill-meter">
+                    <div class="skill-fill" style="width: 90%;"></div>
+                </div>
             </div>
-            <a href="https://github.com/VasukiBasur/heritage-handloom-tracker"
-   class="project-button"
-   target="_blank"
-   rel="noopener noreferrer">
-    View Project →
-</a>
 
-        </div>
-
-
-        <!-- Project 3 -->
-        <div class="project-card">
-
-            <div class="project-number">04</div>
-
-            <div class="project-icon">🍿</div>
-
-            <h3>Snack Hub</h3>
-
-            <p>
-                A responsive snack ordering website featuring
-                product browsing, cart functionality, local
-                storage, and interactive data visualization.
-            </p>
-
-            <div class="project-tags">
-                <span>HTML</span>
-                <span>CSS</span>
-                <span>JavaScript</span>
-                <span>Chart.js</span>
+            <!-- JavaScript -->
+            <div class="skill-card">
+                <div class="skill-card-top">
+                    <div class="skill-icon-wrap">
+                        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path d="M16 18v-8a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v8"></path>
+                            <path d="M12 2v20"></path>
+                        </svg>
+                    </div>
+                    <span class="skill-tag">Scripting</span>
+                </div>
+                <h3>JavaScript (ES6+)</h3>
+                <p>DOM manipulation, asynchronous operations, event handling, dynamic components, and API integration.
+                </p>
+                <div class="skill-meter">
+                    <div class="skill-fill" style="width: 82%;"></div>
+                </div>
             </div>
-            <a href="https://github.com/VasukiBasur/snack-hub-website"
-   class="project-button"
-   target="_blank"
-   rel="noopener noreferrer">
-    View Project →
-</a>
-           
-        </div>
 
-
-
-        <!-- Project 4 -->
-    <div class="project-card">
-
-        <div class="project-number">03</div>
-
-        <div class="project-icon">🏫</div>
-
-            <h3>Smart Campus Resource Platform</h3>
-
-            <p>
-                A smart resource management platform for
-                booking classrooms and laboratories while
-                preventing scheduling conflicts and improving
-                campus resource utilization.
-            </p>
-
-            <div class="project-tags">
-                <span>HTML</span>
-                <span>CSS</span>
-                <span>JavaScript</span>
-                <span>Database</span>
+            <!-- SQL & DBMS -->
+            <div class="skill-card">
+                <div class="skill-card-top">
+                    <div class="skill-icon-wrap">
+                        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <ellipse cx="12" cy="5" rx="9" ry="3"></ellipse>
+                            <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"></path>
+                            <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path>
+                        </svg>
+                    </div>
+                    <span class="skill-tag">Database</span>
+                </div>
+                <h3>SQL &amp; DBMS</h3>
+                <p>Relational schema design, normalization, complex querying, joins, transactions, and indexing.</p>
+                <div class="skill-meter">
+                    <div class="skill-fill" style="width: 84%;"></div>
+                </div>
             </div>
-        
+
+            <!-- AI & Machine Learning -->
+            <div class="skill-card">
+                <div class="skill-card-top">
+                    <div class="skill-icon-wrap">
+                        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path
+                                d="M9.5 2A2.5 2.5 0 0 1 12 4.5v15a2.5 2.5 0 0 1-4.96.44 2.5 2.5 0 0 1-2.96-3.08 3 3 0 0 1-.34-5.58 2.5 2.5 0 0 1 1.32-4.24 2.5 2.5 0 0 1 4.44-2.04z">
+                            </path>
+                            <path
+                                d="M14.5 2A2.5 2.5 0 0 0 12 4.5v15a2.5 2.5 0 0 0 4.96.44 2.5 2.5 0 0 0 2.96-3.08 3 3 0 0 0 .34-5.58 2.5 2.5 0 0 0-1.32-4.24 2.5 2.5 0 0 0-4.44-2.04z">
+                            </path>
+                        </svg>
+                    </div>
+                    <span class="skill-tag">Emerging Tech</span>
+                </div>
+                <h3>AI &amp; Machine Learning</h3>
+                <p>Natural Language Processing, sentiment analysis, exploratory data analysis, and intelligent models.
+                </p>
+                <div class="skill-meter">
+                    <div class="skill-fill" style="width: 78%;"></div>
+                </div>
+            </div>
         </div>
-    </div>
+    </section>
 
-</section>
+    <!-- Projects Section -->
+    <section id="projects" class="projects-section">
+        <div class="section-heading">
+            <span class="section-tag">Featured Work</span>
+            <h2>Selected Projects</h2>
+            <p class="subtitle">A showcase of full-stack platforms, sentiment AI analyzers, and practical resource
+                systems.</p>
+        </div>
 
+        <div class="projects-grid">
+            <!-- Project 1 -->
+            <div class="project-card">
+                <div>
+                    <div class="project-card-header">
+                        <span class="project-number-badge">PROJECT 01</span>
+                        <div class="project-icon-box">
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path d="M12 2a10 10 0 1 0 10 10H12V2z"></path>
+                                <path d="M12 12L2.5 7.5"></path>
+                            </svg>
+                        </div>
+                    </div>
 
-<!-- Hackathons Section -->
-<section id="hackathons" class="hackathons-section">
+                    <h3>InsightAI</h3>
+                    <p>
+                        An intelligent AI-powered sentiment analysis web application that analyzes user input and text
+                        streams,
+                        classifying emotional polarity with actionable data visualizations through an interactive
+                        dashboard.
+                    </p>
 
-    <div class="section-heading">
-        <p>EXPERIENCE BEYOND THE CLASSROOM</p>
-        <h2>Hackathons & Technical Events</h2>
-    </div>
+                    <div class="project-tags">
+                        <span>Python</span>
+                        <span>Flask</span>
+                        <span>TextBlob</span>
+                        <span>Chart.js</span>
+                        <span>AI/NLP</span>
+                    </div>
+                </div>
 
-    <div class="timeline">
+                <div class="project-footer">
+                    <a href="https://github.com/VasukiBasur/InsightAI" class="project-btn primary" target="_blank"
+                        rel="noopener noreferrer">
+                        <span>View Source</span>
+                        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path
+                                d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22">
+                            </path>
+                        </svg>
+                    </a>
+                </div>
+            </div>
 
-        <div class="timeline-item">
+            <!-- Project 2 -->
+            <div class="project-card">
+                <div>
+                    <div class="project-card-header">
+                        <span class="project-number-badge">PROJECT 02</span>
+                        <div class="project-icon-box">
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <polygon points="12 2 2 7 12 12 22 7 12 2"></polygon>
+                                <polyline points="2 17 12 22 22 17"></polyline>
+                            </svg>
+                        </div>
+                    </div>
 
-            <div class="timeline-dot">🚀</div>
+                    <h3>Heritage Handloom Management</h3>
+                    <p>
+                        A comprehensive database-driven platform engineered to digitize traditional handloom business
+                        operations,
+                        seamlessly interconnecting artisans, suppliers, customers, inventory, and delivery tracking.
+                    </p>
 
-            <div class="timeline-content">
-                <span class="timeline-label">HACKATHON</span>
+                    <div class="project-tags">
+                        <span>HTML5</span>
+                        <span>CSS3</span>
+                        <span>JavaScript</span>
+                        <span>SQL</span>
+                        <span>DBMS</span>
+                    </div>
+                </div>
 
-                <h3>CodeBegin Hackathon</h3>
+                <div class="project-footer">
+                    <a href="https://github.com/VasukiBasur/heritage-handloom-tracker" class="project-btn primary"
+                        target="_blank" rel="noopener noreferrer">
+                        <span>View Source</span>
+                        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path
+                                d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22">
+                            </path>
+                        </svg>
+                    </a>
+                </div>
+            </div>
 
-                <p>
-                    Participated in a hackathon focused on developing
-                    practical technology solutions and gained hands-on
-                    experience in problem-solving, teamwork and rapid
-                    prototyping.
+            <!-- Project 3 -->
+            <div class="project-card">
+                <div>
+                    <div class="project-card-header">
+                        <span class="project-number-badge">PROJECT 03</span>
+                        <div class="project-icon-box">
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <circle cx="9" cy="21" r="1"></circle>
+                                <circle cx="20" cy="21" r="1"></circle>
+                                <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+                            </svg>
+                        </div>
+                    </div>
+
+                    <h3>Snack Hub</h3>
+                    <p>
+                        A responsive e-commerce snack ordering web application featuring catalog browsing, client-side
+                        cart persistence
+                        via LocalStorage, dynamic pricing calculations, and interactive order analytics with Chart.js.
+                    </p>
+
+                    <div class="project-tags">
+                        <span>HTML5</span>
+                        <span>CSS3</span>
+                        <span>JavaScript</span>
+                        <span>Chart.js</span>
+                        <span>LocalStorage</span>
+                    </div>
+                </div>
+
+                <div class="project-footer">
+                    <a href="https://github.com/VasukiBasur/snack-hub-website" class="project-btn primary"
+                        target="_blank" rel="noopener noreferrer">
+                        <span>View Source</span>
+                        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path
+                                d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22">
+                            </path>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Project 4 -->
+            <div class="project-card">
+                <div>
+                    <div class="project-card-header">
+                        <span class="project-number-badge">PROJECT 04</span>
+                        <div class="project-icon-box">
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                                <line x1="16" y1="2" x2="16" y2="6"></line>
+                                <line x1="8" y1="2" x2="8" y2="6"></line>
+                                <line x1="3" y1="10" x2="21" y2="10"></line>
+                            </svg>
+                        </div>
+                    </div>
+
+                    <h3>Smart Campus Resource Platform</h3>
+                    <p>
+                        An intelligent campus management and booking system designed for scheduling classrooms,
+                        auditoriums, and laboratory
+                        equipment, effectively preventing scheduling collisions and maximizing institutional asset
+                        efficiency.
+                    </p>
+
+                    <div class="project-tags">
+                        <span>HTML5</span>
+                        <span>CSS3</span>
+                        <span>JavaScript</span>
+                        <span>SQL</span>
+                        <span>Conflict Resolution</span>
+                    </div>
+                </div>
+
+                <div class="project-footer">
+                    <span class="project-btn" style="cursor: default; opacity: 0.85;">
+                        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <circle cx="12" cy="12" r="10"></circle>
+                            <polyline points="12 6 12 12 14 14"></polyline>
+                        </svg>
+                        <span>Campus Project</span>
+                    </span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Hackathons Section -->
+    <section id="hackathons" class="hackathons-section">
+        <div class="section-heading">
+            <span class="section-tag">Competitive Tech</span>
+            <h2>Hackathons &amp; Technical Events</h2>
+            <p class="subtitle">Experience beyond the classroom—building under pressure, collaborating, and shipping
+                creative prototypes.</p>
+        </div>
+
+        <div class="timeline">
+            <!-- Event 1 -->
+            <div class="timeline-item">
+                <div class="timeline-dot">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
+                    </svg>
+                </div>
+                <div class="timeline-content">
+                    <span class="timeline-label">HACKATHON</span>
+                    <h3>CodeBegin Hackathon</h3>
+                    <p>
+                        Collaborated in an intensive hackathon environment focused on conceptualizing and developing
+                        practical technology solutions.
+                        Sharpened rapid prototyping, team communication, and architecture under timed milestones.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Event 2 -->
+            <div class="timeline-item">
+                <div class="timeline-dot">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <line x1="9" y1="18" x2="15" y2="18"></line>
+                        <line x1="10" y1="22" x2="14" y2="22"></line>
+                        <path
+                            d="M15.09 14c.18-.98.65-1.74 1.41-2.5A4.65 4.65 0 0 0 18 8 6 6 0 0 0 6 8c0 1 .23 2.23 1.5 3.5A4.61 4.61 0 0 1 8.91 14">
+                        </path>
+                    </svg>
+                </div>
+                <div class="timeline-content">
+                    <span class="timeline-label">TECHNICAL EVENT</span>
+                    <h3>Digitise Chikkamagaluru</h3>
+                    <p>
+                        Engaged in regional technology ideation sessions, pitching digitization strategies and digital
+                        systems to tackle
+                        civic and local commercial workflows.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Event 3 -->
+            <div class="timeline-item">
+                <div class="timeline-dot">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="12" cy="12" r="3"></circle>
+                        <path
+                            d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z">
+                        </path>
+                    </svg>
+                </div>
+                <div class="timeline-content">
+                    <span class="timeline-label">HACKATHON</span>
+                    <h3>Mind Mash</h3>
+                    <p>
+                        High-energy technical problem-solving event emphasizing algorithmic thinking, collaborative
+                        product ideation,
+                        and presenting functional solutions to an evaluation panel.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Event 4 -->
+            <div class="timeline-item">
+                <div class="timeline-dot">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"></path>
+                        <path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"></path>
+                        <path d="M4 22h16"></path>
+                        <path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"></path>
+                        <path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"></path>
+                        <path d="M18 2H6v7a6 6 0 0 0 12 0V2z"></path>
+                    </svg>
+                </div>
+                <div class="timeline-content">
+                    <span class="timeline-label">COLLEGE EVENTS</span>
+                    <h3>College Hackathons &amp; Technical Events</h3>
+                    <p>
+                        Active participant across institutional hackathons, technical symposiums, and coding challenges,
+                        enhancing public presentation skills and competitive coding stamina.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certifications Section -->
+    <section id="certifications" class="certifications-section">
+        <div class="section-heading">
+            <span class="section-tag">Accreditations</span>
+            <h2>Certifications &amp; Training</h2>
+            <p class="subtitle">Continuous self-driven learning to validate core computer science principles and modern
+                technologies.</p>
+        </div>
+
+        <div class="certifications-grid">
+            <div class="certification-card">
+                <div class="cert-top">
+                    <div class="certification-icon">
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
+                            <path
+                                d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 15l-4-4 1.41-1.41L11 14.17l6.59-6.59L19 9l-8 8z" />
+                        </svg>
+                    </div>
+                    <span class="cert-badge">
+                        <svg viewBox="0 0 24 24" fill="none" stroke-width="2.5">
+                            <polyline points="20 6 9 17 4 12"></polyline>
+                        </svg>
+                        Verified
+                    </span>
+                </div>
+                <h3>Python Programming</h3>
+                <p>Comprehensive training in Python syntax, OOP, modules, file I/O, and problem-solving fundamentals.
                 </p>
             </div>
 
-        </div>
-
-
-        <div class="timeline-item">
-
-            <div class="timeline-dot">💡</div>
-
-            <div class="timeline-content">
-                <span class="timeline-label">TECHNICAL EVENT</span>
-
-                <h3>Digitise Chikkamagaluru</h3>
-
-                <p>
-                    Participated in a technology-focused event exploring
-                    digital solutions and innovative ideas for real-world
-                    challenges.
-                </p>
+            <div class="certification-card">
+                <div class="cert-top">
+                    <div class="certification-icon">
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <rect x="2" y="2" width="20" height="20" rx="5"></rect>
+                            <path d="M16 8a5 5 0 1 0 0 8"></path>
+                        </svg>
+                    </div>
+                    <span class="cert-badge">
+                        <svg viewBox="0 0 24 24" fill="none" stroke-width="2.5">
+                            <polyline points="20 6 9 17 4 12"></polyline>
+                        </svg>
+                        Verified
+                    </span>
+                </div>
+                <h3>C Programming</h3>
+                <p>System programming fundamentals, dynamic memory allocation, pointers, and algorithmic structures.</p>
             </div>
 
-        </div>
-
-
-        <div class="timeline-item">
-
-            <div class="timeline-dot">🧠</div>
-
-            <div class="timeline-content">
-                <span class="timeline-label">HACKATHON</span>
-
-                <h3>Mind Mash</h3>
-
-                <p>
-                    Participated in a collaborative technical event,
-                    working with ideas, problem-solving and technology
-                    to develop solutions under time constraints.
-                </p>
+            <div class="certification-card">
+                <div class="cert-top">
+                    <div class="certification-icon">
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path d="M5 12.55a11 11 0 0 1 14.08 0"></path>
+                            <path d="M1.42 9a16 16 0 0 1 21.16 0"></path>
+                            <path d="M8.53 16.11a6 6 0 0 1 6.95 0"></path>
+                            <line x1="12" y1="20" x2="12.01" y2="20"></line>
+                        </svg>
+                    </div>
+                    <span class="cert-badge">
+                        <svg viewBox="0 0 24 24" fill="none" stroke-width="2.5">
+                            <polyline points="20 6 9 17 4 12"></polyline>
+                        </svg>
+                        Verified
+                    </span>
+                </div>
+                <h3>Internet of Things</h3>
+                <p>Foundations of smart connected devices, sensor networks, communication protocols, and embedded
+                    basics.</p>
             </div>
 
-        </div>
-
-
-        <div class="timeline-item">
-
-            <div class="timeline-dot">🏫</div>
-
-            <div class="timeline-content">
-                <span class="timeline-label">COLLEGE EVENTS</span>
-
-                <h3>College Hackathons & Technical Events</h3>
-
-                <p>
-                    Participated in multiple college-level hackathons
-                    and technical events, gaining experience in
-                    collaboration, ideation, presentation and
-                    building technology-based solutions.
-                </p>
+            <div class="certification-card">
+                <div class="cert-top">
+                    <div class="certification-icon">
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <ellipse cx="12" cy="5" rx="9" ry="3"></ellipse>
+                            <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"></path>
+                            <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path>
+                        </svg>
+                    </div>
+                    <span class="cert-badge">
+                        <svg viewBox="0 0 24 24" fill="none" stroke-width="2.5">
+                            <polyline points="20 6 9 17 4 12"></polyline>
+                        </svg>
+                        Verified
+                    </span>
+                </div>
+                <h3>SQL and DBMS</h3>
+                <p>Relational database management, relational algebra, table optimization, constraints, and DDL/DML
+                    queries.</p>
             </div>
 
-        </div>
-
-    </div>
-
-</section>
-
-
-<!-- Certifications Section -->
-<section id="certifications" class="certifications-section">
-
-    <div class="section-heading">
-        <p>MY LEARNING JOURNEY</p>
-        <h2>Certifications & Courses</h2>
-    </div>
-
-    <div class="certifications-grid">
-
-        <div class="certification-card">
-            <div class="certification-icon">🐍</div>
-            <h3>Python Programming</h3>
-            <p>Programming fundamentals and Python development.</p>
-        </div>
-
-        <div class="certification-card">
-            <div class="certification-icon">💻</div>
-            <h3>C Programming</h3>
-            <p>Programming concepts and problem-solving using C.</p>
-        </div>
-
-        <div class="certification-card">
-            <div class="certification-icon">🌐</div>
-            <h3>Internet of Things</h3>
-            <p>Fundamentals of IoT and connected technologies.</p>
-        </div>
-
-        <div class="certification-card">
-            <div class="certification-icon">🌐</div>
-            <h3>SQL and DBMS</h3>
-            <p>Database querying and management.</p>
-        </div>
-
-        <div class="certification-card">
-    <div class="certification-icon">🧠</div>
-    <h3>Data Structures & Algorithms in C</h3>
-    <p>
-        Learning and applying fundamental data structures,
-        algorithms, and problem-solving techniques using C.
-    </p>
-</div>
-
-
-    </div>
-
-</section>
-
-
-<!-- Currently Learning Section -->
-<section id="learning" class="learning-section">
-
-    <div class="section-heading">
-        <p>ALWAYS GROWING</p>
-        <h2>Currently Learning</h2>
-    </div>
-
-    <div class="learning-container">
-
-
-        <div class="learning-card">
-            <span>🍃</span>
-            <div>
-                <h3>MongoDB</h3>
-                <p>Exploring NoSQL databases and document-based data.</p>
+            <div class="certification-card">
+                <div class="cert-top">
+                    <div class="certification-icon">
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <circle cx="12" cy="12" r="3"></circle>
+                            <line x1="3" y1="9" x2="21" y2="9"></line>
+                            <line x1="3" y1="15" x2="21" y2="15"></line>
+                        </svg>
+                    </div>
+                    <span class="cert-badge">
+                        <svg viewBox="0 0 24 24" fill="none" stroke-width="2.5">
+                            <polyline points="20 6 9 17 4 12"></polyline>
+                        </svg>
+                        Verified
+                    </span>
+                </div>
+                <h3>Data Structures &amp; Algorithms in C</h3>
+                <p>Linear and non-linear data structures: Linked Lists, Stacks, Queues, Trees, Graphs, Sorting &amp;
+                    Searching.</p>
             </div>
         </div>
+    </section>
 
-    <!-- React -->
-<div class="learning-card">
-    <span>⚛️</span>
-    <div>
-        <h3>React</h3>
-        <p>
-            Learning component-based frontend development
-            and building interactive user interfaces.
-        </p>
-    </div>
-</div>
-
-
-<!-- Backend Development -->
-<div class="learning-card">
-    <span>⚙️</span>
-    <div>
-        <h3>Backend Development</h3>
-        <p>
-            Building server-side applications, APIs and
-            backend functionality using Flask.
-        </p>
-    </div>
-</div>
-
-
-<!-- Full-Stack Development -->
-<div class="learning-card">
-    <span>🌐</span>
-    <div>
-        <h3>Full-Stack Development</h3>
-        <p>
-            Learning to connect frontend, backend and
-            databases to build complete web applications.
-        </p>
-    </div>
-</div>
-
-
-        <div class="learning-card">
-    <span>🤖</span>
-    <div>
-        <h3>Generative AI</h3>
-        <p>Exploring Generative AI concepts and applications.</p>
-    </div>
-</div>
-
-    </div>
-
-</section>
-
-<!-- Resume Section -->
-<section id="resume" class="resume-section">
-
-    <div class="resume-card">
-
-        <div class="resume-icon">
-            📄
+    <!-- Currently Learning Section -->
+    <section id="learning" class="learning-section">
+        <div class="section-heading">
+            <span class="section-tag">Expanding Horizons</span>
+            <h2>Currently Learning</h2>
+            <p class="subtitle">Technologies and domains I am actively exploring to grow into a versatile full-stack
+                software engineer.</p>
         </div>
 
-        <div class="resume-content">
+        <div class="learning-container">
+            <div class="learning-card">
+                <div class="learning-icon-box">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path
+                            d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z">
+                        </path>
+                    </svg>
+                </div>
+                <div>
+                    <h3>MongoDB</h3>
+                    <p>Exploring NoSQL document schemas, indexing, JSON-like structures, and flexible aggregations.</p>
+                </div>
+            </div>
 
-            <span>MY RESUME</span>
+            <div class="learning-card">
+                <div class="learning-icon-box">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="12" cy="12" r="2"></circle>
+                        <ellipse cx="12" cy="12" rx="10" ry="4"></ellipse>
+                        <ellipse cx="12" cy="12" rx="10" ry="4" transform="rotate(60 12 12)"></ellipse>
+                        <ellipse cx="12" cy="12" rx="10" ry="4" transform="rotate(120 12 12)"></ellipse>
+                    </svg>
+                </div>
+                <div>
+                    <h3>React</h3>
+                    <p>Building scalable component hierarchies, state hooks, responsive single-page interfaces, and
+                        modern virtual DOM.</p>
+                </div>
+            </div>
 
-            <h2>Want to know more about me?</h2>
+            <div class="learning-card">
+                <div class="learning-icon-box">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <rect x="2" y="2" width="20" height="8" rx="2" ry="2"></rect>
+                        <rect x="2" y="14" width="20" height="8" rx="2" ry="2"></rect>
+                        <line x1="6" y1="6" x2="6.01" y2="6"></line>
+                        <line x1="6" y1="18" x2="6.01" y2="18"></line>
+                    </svg>
+                </div>
+                <div>
+                    <h3>Backend Development</h3>
+                    <p>Developing RESTful APIs, routing, middleware, session management, and server-side logic using
+                        Python Flask.</p>
+                </div>
+            </div>
 
-            <p>
-                Explore my education, technical skills, projects,
-                hackathons, certifications and learning journey.
-            </p>
+            <div class="learning-card">
+                <div class="learning-icon-box">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <polygon points="12 2 2 7 12 12 22 7 12 2"></polygon>
+                        <polyline points="2 17 12 22 22 17"></polyline>
+                        <polyline points="2 12 12 17 22 12"></polyline>
+                    </svg>
+                </div>
+                <div>
+                    <h3>Full-Stack Integration</h3>
+                    <p>Bridging client user experiences, server architectures, and databases into cohesive, robust web
+                        solutions.</p>
+                </div>
+            </div>
 
+            <div class="learning-card">
+                <div class="learning-icon-box">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path
+                            d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83">
+                        </path>
+                    </svg>
+                </div>
+                <div>
+                    <h3>Generative AI</h3>
+                    <p>Investigating Large Language Models, prompt engineering, AI agents, embeddings, and intelligent
+                        tool integrations.</p>
+                </div>
+            </div>
         </div>
+    </section>
 
-        <div class="resume-actions">
+    <!-- Resume Section -->
+    <section id="resume" class="resume-section">
+        <div class="resume-card">
+            <div class="resume-left">
+                <div class="resume-icon-badge">
+                    <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                        <polyline points="14 2 14 8 20 8"></polyline>
+                        <line x1="16" y1="13" x2="8" y2="13"></line>
+                        <line x1="16" y1="17" x2="8" y2="17"></line>
+                        <polyline points="10 9 9 9 8 9"></polyline>
+                    </svg>
+                </div>
+                <div class="resume-content">
+                    <span>Curriculum Vitae</span>
+                    <h2>Interested in working together?</h2>
+                    <p>
+                        Take a comprehensive look at my academic record, technical competencies, engineering projects,
+                        hackathon experiences, and career aspirations.
+                    </p>
+                </div>
+            </div>
 
-           <a href="VasukiBasurResume.pdf" target="_blank" class="resume-button">
-    View Resume
-</a>
-
-<a href="VasukiBasurResume.pdf" download class="resume-button secondary">
-    Download
-</a>
-
-        </div>
-
-    </div>
-
-</section>
-
-<!-- Contact Section -->
-<section id="contact" class="contact-section">
-
-    <div class="section-heading">
-        <p>GET IN TOUCH</p>
-        <h2>Let's Connect</h2>
-    </div>
-
-    <div class="contact-container">
-
-        <div class="contact-intro">
-            <h3>Have an idea or opportunity?</h3>
-
-            <p>
-                I'm always interested in learning, collaborating,
-                and exploring new opportunities in technology.
-                Feel free to reach out!
-            </p>
-
-            <div class="contact-details">
-
-    <div class="contact-item">
-        <span>📧</span>
-        <div>
-            <small>Email</small>
-            <p>
-                <a href="mailto:vasukibasur@gmail.com">
-                    vasukibasur@gmail.com
+            <div class="resume-actions">
+                <a href="VasukiBasurResume.pdf" target="_blank" class="resume-btn primary">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path>
+                        <circle cx="12" cy="12" r="3"></circle>
+                    </svg>
+                    <span>View Resume</span>
                 </a>
-            </p>
-        </div>
-    </div>
 
-    <div class="contact-item">
-        <span>💼</span>
-        <div>
-            <small>LinkedIn</small>
-            <p>
-                <a href="https://www.linkedin.com/in/vasuki-basur-166a91316?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank">
-                    LinkedIn Profile
+                <a href="VasukiBasurResume.pdf" download="Vasuki_Basur_Resume.pdf" class="resume-btn secondary">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                        <polyline points="7 10 12 15 17 10"></polyline>
+                        <line x1="12" y1="15" x2="12" y2="3"></line>
+                    </svg>
+                    <span>Download PDF</span>
                 </a>
-            </p>
+            </div>
         </div>
-    </div>
+    </section>
 
-    <div class="contact-item">
-        <span>🐙</span>
-        <div>
-            <small>GitHub</small>
-            <p>
-                <a href="https://github.com/VasukiBasur" target="_blank">
-                    GitHub Profile
-                </a>
-            </p>
-        </div>
-    </div>
-
-</div>
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="section-heading">
+            <span class="section-tag">Let's Connect</span>
+            <h2>Get In Touch</h2>
+            <p class="subtitle">Whether you have an inquiry, open role, internship opportunity, or just want to discuss
+                tech—I'm all ears!</p>
         </div>
 
+        <div class="contact-container">
+            <div class="contact-intro">
+                <h3>Have an idea or opportunity?</h3>
+                <p>
+                    I'm actively seeking opportunities to contribute to dynamic software engineering teams, build
+                    impactful tools,
+                    and continue growing as a developer.
+                </p>
 
-        <form
-    class="contact-form"
-    action="https://formspree.io/f/xoeajepd"
-    method="POST"
->
+                <div class="contact-details">
+                    <!-- Email Item -->
+                    <div class="contact-item">
+                        <div class="contact-item-left">
+                            <div class="contact-icon-box">
+                                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <path
+                                        d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z">
+                                    </path>
+                                    <polyline points="22,6 12,13 2,6"></polyline>
+                                </svg>
+                            </div>
+                            <div>
+                                <small>Direct Email</small>
+                                <a href="mailto:vasukibasur@gmail.com">vasukibasur@gmail.com</a>
+                            </div>
+                        </div>
+                        <button class="copy-btn" id="copyEmailBtn" title="Copy Email" aria-label="Copy Email">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                                <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                            </svg>
+                        </button>
+                    </div>
 
-    <input
-        type="text"
-        name="name"
-        placeholder="Your Name"
-        required
-    >
+                    <!-- LinkedIn Item -->
+                    <div class="contact-item">
+                        <div class="contact-item-left">
+                            <div class="contact-icon-box">
+                                <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
+                                    <path
+                                        d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.738-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z" />
+                                </svg>
+                            </div>
+                            <div>
+                                <small>LinkedIn</small>
+                                <a href="https://www.linkedin.com/in/vasuki-basur-166a91316?utm_source=share_via&utm_content=profile&utm_medium=member_android"
+                                    target="_blank" rel="noopener noreferrer">
+                                    Vasuki Basur Profile →
+                                </a>
+                            </div>
+                        </div>
+                    </div>
 
-    <input
-        type="email"
-        name="email"
-        placeholder="Your Email"
-        required
-    >
+                    <!-- GitHub Item -->
+                    <div class="contact-item">
+                        <div class="contact-item-left">
+                            <div class="contact-icon-box">
+                                <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
+                                    <path fill-rule="evenodd" clip-rule="evenodd"
+                                        d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" />
+                                </svg>
+                            </div>
+                            <div>
+                                <small>GitHub</small>
+                                <a href="https://github.com/VasukiBasur" target="_blank" rel="noopener noreferrer">
+                                    github.com/VasukiBasur →
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
 
-    <textarea
-        name="message"
-        rows="6"
-        placeholder="Your Message"
-        required
-    ></textarea>
+            <!-- Contact Form -->
+            <form class="contact-form" action="https://formspree.io/f/xoeajepd" method="POST" id="contactForm">
+                <div class="form-group">
+                    <label for="formName">Your Name</label>
+                    <input type="text" id="formName" name="name" placeholder="John Doe" required autocomplete="name">
+                </div>
 
-    <button type="submit">
-        Send Message ✨
+                <div class="form-group">
+                    <label for="formEmail">Your Email Address</label>
+                    <input type="email" id="formEmail" name="email" placeholder="john@example.com" required
+                        autocomplete="email">
+                </div>
+
+                <div class="form-group">
+                    <label for="formMessage">Your Message</label>
+                    <textarea id="formMessage" name="message" rows="5"
+                        placeholder="Tell me about your project, ideas, or opportunity..." required></textarea>
+                </div>
+
+                <button type="submit" id="submitBtn">
+                    <span>Send Message</span>
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="2.5">
+                        <line x1="22" y1="2" x2="11" y2="13"></line>
+                        <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                    </svg>
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2026 Vasuki Basur. Designed with Cyber Emerald &amp; Mint Neon aesthetics.</p>
+
+        <div class="footer-socials">
+            <a href="https://github.com/VasukiBasur" class="footer-social-link" target="_blank"
+                rel="noopener noreferrer" title="GitHub" aria-label="GitHub">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                    <path fill-rule="evenodd" clip-rule="evenodd"
+                        d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" />
+                </svg>
+            </a>
+
+            <a href="https://www.linkedin.com/in/vasuki-basur-166a91316?utm_source=share_via&utm_content=profile&utm_medium=member_android"
+                class="footer-social-link" target="_blank" rel="noopener noreferrer" title="LinkedIn"
+                aria-label="LinkedIn">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                    <path
+                        d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.738-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z" />
+                </svg>
+            </a>
+
+            <a href="mailto:vasukibasur@gmail.com" class="footer-social-link" title="Email" aria-label="Email">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                    <polyline points="22,6 12,13 2,6"></polyline>
+                </svg>
+            </a>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop" aria-label="Scroll to top" title="Back to top">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+            stroke-linecap="round" stroke-linejoin="round">
+            <line x1="12" y1="19" x2="12" y2="5"></line>
+            <polyline points="5 12 12 5 19 12"></polyline>
+        </svg>
     </button>
 
-</form>
-
+    <!-- Interactive Toast Notification -->
+    <div class="toast-notice" id="toastNotice">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--mint-neon)" stroke-width="2.5">
+            <polyline points="20 6 9 17 4 12"></polyline>
+        </svg>
+        <span id="toastText">Email copied to clipboard!</span>
     </div>
 
-</section>
-
-
-<!-- Footer -->
-<footer class="footer">
-
-    <p>
-        © 2026 Vasuki Basur. Built with HTML & CSS.
-    </p>
-
-</footer>
-<script src="script.js"></script>
+    <!-- Scripts -->
+    <script src="script.js"></script>
 </body>
+
 </html>
